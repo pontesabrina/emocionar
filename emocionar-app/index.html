@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minhas Metas Pessoais</title>
+
+  <!-- Manifesto para PWA -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Estilos externos -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Registro do Service Worker -->
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js")
+        .then(() => console.log("Service Worker registrado!"))
+        .catch((error) => console.error("Erro no Service Worker:", error));
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Minhas Metas Pessoais</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="autoavaliacao.html">Autoavaliação</a></li>
+        <li><a href="respostas.html">Respostas</a></li>
+        <li><a href="conteudo.html">Conteúdos</a></li>
+        <li><a href="metas.html">Metas</a></li>
+        <li><a href="desabafo.html">Desabafo</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="fade-in">
+    <section class="boas-vindas">
+      <h2>Bem-vindo ao Minhas Metas Pessoais</h2>
+      <p>Uma jornada de autodescoberta e crescimento. Defina metas significativas, acompanhe seu progresso e inspire-se em cada conquista.</p>
+      <button onclick="location.href='metas.html'">Comece Agora</button>
+    </section>
+
+    <section class="destaques">
+      <div class="meta-card">
+        <h2><i class="fas fa-heart" style="color:#ff7675;"></i> Autoavaliação</h2>
+        <p>Reflita sobre suas emoções e pensamentos para entender melhor a si mesma.</p>
+      </div>
+
+      <div class="meta-card">
+        <h2><i class="fas fa-book" style="color:#27ae60;"></i> Propósito</h2>
+        <p>Encontre inspiração para seus estudos e desenvolva um propósito significativo.</p>
+      </div>
+
+      <div class="meta-card">
+        <h2><i class="fas fa-dove" style="color:#a29bfe;"></i> Espiritualidade</h2>
+        <p>Nutra sua fé e conecte-se com seu lado espiritual para encontrar paz e serenidade.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
